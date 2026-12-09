@@ -11,6 +11,7 @@ Daily scan of Village Pump, admin noticeboards, open RfCs, and AfD logs, ranked 
 
 ## Reports
 
+- [2026-12-09](reports/2026-12-09.html)
 - [2026-12-08](reports/2026-12-08.html)
 - [2026-12-07](reports/2026-12-07.html)
 - [2026-12-06](reports/2026-12-06.html)
